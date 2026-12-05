@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1060" width="1000" height="1060"><title>Desktop wireframe</title><style>.b{fill:#f3f3f3;stroke:#555;stroke-width:1.5}.a{fill:#e8eef8;stroke:#555;stroke-width:1.5}text{font-family:Arial;font-size:14px;text-anchor:middle;fill:#222}</style><rect width="1000" height="1060" fill="white"/>
+<rect class="b" x="20" y="45" width="960" height="50"/><text x="500" y="75">Header: logo | nav links | KK RU EN</text>
+<rect class="a" x="20" y="110" width="960" height="200"/><text x="500" y="215">Intro (data-section=intro): name, tagline, text | avatar AK</text>
+<rect class="b" x="20" y="325" width="960" height="120"/><text x="500" y="390">Education (data-section=education)</text>
+<rect class="a" x="20" y="460" width="960" height="170"/><text x="500" y="550">Subjects (data-section=subjects): semester cards, names only</text>
+<rect class="b" x="20" y="645" width="960" height="110"/><text x="500" y="705">Activities (data-section=activities)</text>
+<rect class="a" x="20" y="770" width="960" height="110"/><text x="500" y="830">Projects (data-section=projects): 2 cards</text>
+<rect class="b" x="20" y="895" width="470" height="80"/><text x="255" y="940">Plans (data-section=plans)</text>
+<rect class="a" x="510" y="895" width="470" height="80"/><text x="745" y="940">Contact (data-section=contact)</text>
+<rect class="b" x="20" y="990" width="960" height="50"/><text x="500" y="1020">Privacy (data-section=privacy) + Footer</text></svg>
