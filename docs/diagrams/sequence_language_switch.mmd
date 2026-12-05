@@ -1,0 +1,15 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Language button
+  participant A as App state
+  participant T as Translations dictionary
+  participant D as Document
+  participant L as localStorage
+  V->>B: Click KK, RU or EN
+  B->>A: setLanguage(code)
+  A->>T: Get strings for code
+  T-->>A: Strings for code
+  A->>D: Re-render all sections
+  A->>D: Set html lang, title and meta description
+  A->>L: Save code (try/catch)
+  D-->>V: Page shown in the chosen language
