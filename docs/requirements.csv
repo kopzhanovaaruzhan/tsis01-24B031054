@@ -1,1 +1,40 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,"Visitor can switch language between KK, RU and EN from every section of the site",high,1
+FR-02,FR,,"Switching language updates all visible text, the page title, the meta description and html lang",high,1
+FR-03,FR,,"Intro section shows name, tagline, short introduction and an avatar or photo",high,1
+FR-04,FR,,"Education section shows KBTU, year, major and previous high school",high,1
+FR-05,FR,,Subjects section lists completed subjects grouped by semester without grades,high,1
+FR-06,FR,,"Activities section shows hobbies, extracurricular activities and achievements",medium,1
+FR-07,FR,,Projects section shows project cards with links only when safe to publish,medium,2
+FR-08,FR,,Plans section describes future study and career plans,medium,2
+FR-09,FR,,Contact section gives a contact method that does not expose phone number or home address,high,2
+FR-10,FR,,Privacy statement section explains what is and is not published,high,2
+FR-11,FR,,"Header navigation links to the main sections: About, Education, Projects, Plans and Contact",high,1
+NFR-01,NFR,,Responsive layout works from 375 px to 1920 px without horizontal scrolling,high,1
+NFR-02,NFR,,Usability: language selector is visible in the header without scrolling,medium,1
+NFR-03,NFR,,"Accessibility: semantic HTML, one h1, alt text on images, visible keyboard focus, readable contrast",high,2
+NFR-04,NFR,,"Privacy: grades, phone, home address, student ID and documents are never published on the site",high,1
+NFR-05,NFR,,Security: site and all assets are served over HTTPS; no secrets in the repository,high,2
+NFR-06,NFR,,Performance: page loads in under 3 s on a mobile connection and has no console errors,medium,2
+NFR-07,NFR,,Maintainability: all translations are in one dictionary; README and AGENTS.md describe commands and conventions,medium,2
+US-01,US,FR-02,As a Russian-speaking visitor I want to read the site in Russian,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then all text is Russian and html lang is ru",high,1
+US-02,US,FR-02,As a Kazakh-speaking visitor I want to read the site in Kazakh,high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then all text is Kazakh, html lang is kk and Kazakh letters display correctly",high,1
+US-03,US,FR-02,As an international visitor I want to read the site in English,high,1
+AC-03,AC,US-03,"Given the home page, When I select EN, Then all text is English and html lang is en",high,1
+US-04,US,FR-01,As a visitor I want to change language from any section without losing my place,high,1
+AC-04,AC,US-04,"Given I am viewing the Contact section, When I click a language button, Then the language changes and I stay in the same section",high,1
+US-05,US,FR-05,As a recruiter I want to quickly find the education and completed subjects,high,1
+AC-05,AC,US-05,"Given the home page, When I click Education in the navigation, Then the Education section opens and shows KBTU and the major",high,1
+AC-06,AC,US-05,"Given the Subjects section, When I read it in any language, Then subjects are grouped by semester and no grades are shown",high,1
+US-06,US,NFR-01,As a visitor on a phone I want a comfortable layout and a working menu,high,1
+AC-07,AC,US-06,"Given a 375 px wide screen, When I open the site, Then there is no horizontal scrolling",high,1
+AC-08,AC,US-06,"Given a mobile screen, When I tap the menu button, Then the navigation opens and I can reach every section",high,1
+US-07,US,FR-09,As a visitor I want to contact the owner without the site exposing private data,high,2
+AC-09,AC,US-07,"Given the Contact section, When I read it, Then an email or profile links are shown and no phone number or home address",high,2
+US-08,US,FR-10,As a privacy-conscious visitor I want to read what the site publishes about the owner,medium,2
+AC-10,AC,US-08,"Given the Privacy section, When I switch between KK, RU and EN, Then the statement is shown in each language",medium,2
+US-09,US,NFR-03,As a keyboard or screen-reader user I want to use the site without a mouse,high,2
+AC-11,AC,US-09,"Given any page, When I check the images, Then every image has non-empty alt text",high,2
+AC-12,AC,US-09,"Given the home page, When I press Tab repeatedly, Then focus moves through links and buttons and is always visible",high,2
