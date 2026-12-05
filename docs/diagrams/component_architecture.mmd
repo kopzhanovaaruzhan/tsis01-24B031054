@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph Browser["Browser (static site, no backend)"]
+    App["App"] --> Header["Header: navigation, language buttons, menu"]
+    App --> Sections["Sections: intro, education, subjects, activities, projects, plans, contact, privacy"]
+    App --> Footer["Footer"]
+    Header --> I18N["Translations dictionary kk / ru / en"]
+    Sections --> I18N
+    App --> Store["localStorage: language only"]
+  end
+  subgraph Build["Build and deploy"]
+    Lovable["Lovable (AI generation)"] --> GH["GitHub (Lovable source repo)"]
+    GH --> Vite["npm run build (Vite)"]
+    Vite --> Dist["dist/ static files"]
+    Dist --> Host["InfinityFree htdocs (HTTPS)"]
+    Dist --> Src["src/ in submission repo"]
+  end
+  Host --> Browser
