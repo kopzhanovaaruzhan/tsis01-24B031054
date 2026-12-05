@@ -7,7 +7,7 @@ Aruzhan Kopzhanova (Копжанова Аружан), Student ID 24B031054, grou
 ## Links
 - Website (HTTPS): https://24b031054.freedev.app
 - This repository: https://github.com/kopzhanovaaruzhan/tsis01-24B031054
-- Vibe-coding platform: Lovable (no shareable project link; React source is synced to <LOVABLE-GITHUB-REPO-URL>)
+- Vibe-coding platform: Lovable (no shareable project link; React source is synced to https://github.com/kopzhanovaaruzhan/portfol-io )
 
 ## Scope
 A one-page personal portfolio in Kazakh, Russian and English: introduction, education, completed subjects, activities, projects, plans, contact and privacy statement. No backend, no login, no database. See `docs/01_requirements.md`.
