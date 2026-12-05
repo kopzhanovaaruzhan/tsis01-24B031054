@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 1260" width="375" height="1260"><title>Mobile wireframe</title><style>.b{fill:#f3f3f3;stroke:#555;stroke-width:1.5}.a{fill:#e8eef8;stroke:#555;stroke-width:1.5}text{font-family:Arial;font-size:12px;text-anchor:middle;fill:#222}</style><rect width="375" height="1260" fill="white"/>
+<rect class="b" x="10" y="36" width="355" height="46"/><text x="187" y="64">logo | KK RU EN | menu button</text>
+<rect class="b" x="10" y="92" width="355" height="36"/><text x="187" y="115">Menu open: links stacked</text>
+<rect class="a" x="10" y="140" width="355" height="200"/><text x="187" y="245">Intro: avatar, name, tagline</text>
+<rect class="b" x="10" y="352" width="355" height="110"/><text x="187" y="412">Education</text>
+<rect class="a" x="10" y="474" width="355" height="230"/><text x="187" y="594">Subjects: cards stacked</text>
+<rect class="b" x="10" y="716" width="355" height="110"/><text x="187" y="776">Activities</text>
+<rect class="a" x="10" y="838" width="355" height="160"/><text x="187" y="921">Projects: cards stacked</text>
+<rect class="b" x="10" y="1010" width="355" height="80"/><text x="187" y="1055">Plans</text>
+<rect class="a" x="10" y="1102" width="355" height="70"/><text x="187" y="1142">Contact</text>
+<rect class="b" x="10" y="1184" width="355" height="60"/><text x="187" y="1219">Privacy + Footer</text></svg>
