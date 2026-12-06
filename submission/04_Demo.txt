@@ -1,4 +1,12 @@
-URL: https://
+URL: https://24b031054.freedev.app
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- No photograph on the site, only an avatar with initials (own photo and license planned as next improvement).
+- Fonts (Montserrat, Inter) are loaded from Google Fonts over HTTPS; this is stated in the privacy statement.
+- The host (InfinityFree) adds a browser check and redirects the first visit to an address with ?i=1; Lighthouse mobile Performance is 82.
+- The email link (mailto) depends on the visitor's mail program; the address is also shown as text.
+- Three review findings are not applied yet: separate names for the two navigation landmarks (REV-03), closing the mobile menu with Escape (REV-09), code formatting (REV-07).
+- Browser tests were done in Chrome and Edge only.
+- Free hosting has no guaranteed uptime.
+- No teacher supervision checkpoints were held (see docs/08_checkpoints.md).
