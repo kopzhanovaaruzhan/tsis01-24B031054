@@ -1,10 +1,13 @@
 # Reflection (400-600 words)
 
 ## From first prompt to launch
+I started on 3 December 2026 with a vague plan. With Claude I wrote a detailed prompt (languages, section markers, content, design rules) and sent it to Lovable that day at 11:51. The first version worked, but it had placeholders instead of my school, email and projects, and its beige and burgundy design felt generic. On 6 December I sent a second prompt that changed the design to a light pastel style and replaced all placeholders, while forbidding any change to the structure, language logic and test markers. I thought the redesign was worth it, even though it used up my Lovable credits. After that I used Lovable in read-only mode to inspect the project, review the code and map the tests, and in build mode to fix the clipped UniHub link, to remove 45 unused interface files and 37 unused packages, and to apply four accessibility fixes. Instead of installing Node, I built the site with a GitHub Actions workflow and uploaded the result to InfinityFree.
 
 ## What I verified
+I checked all three languages myself on the deployed site. A review of the translations file with an AI assistant found five wording problems in Kazakh, one of them factual: Spring is a framework, not a language. I ran a console script with 28 checks, which all passed, and I checked the 375 px layout, the mobile menu, keyboard focus, HTTPS and the links. Lighthouse gave 100 for accessibility, best practices and SEO, and 82 for performance. My sister tested the site without my help and found everything. I also compared the AI answers with the real code and decided myself: I accepted some findings, corrected two, and rejected two, for example the claim that several packages were unused when the build needs them. The details are in `05_ai_review.md` and `tests.csv`.
 
 ## Remaining limitations
+The site has no photo, only an avatar with my initials. Fonts come from Google Fonts, which is why I added a sentence about it to the privacy statement. The host adds a browser check with `?i=1`, and mobile performance is only 82. The email link depends on the visitor's mail program. Three review findings are still open. I had no teacher checkpoints, so nothing was reviewed by the teacher before launch.
 
 ## Next improvement
-
+First, apply the open review findings: separate names for the navigation landmarks, closing the mobile menu with the Escape key and consistent code formatting. Second, host the fonts myself to improve speed and privacy. Third, add my own photo with its license, more projects with safe links, and a dedicated email address. I would also write the tests earlier, so that I could run them after every change.
