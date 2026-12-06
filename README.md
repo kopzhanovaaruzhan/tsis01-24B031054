@@ -13,9 +13,9 @@ Aruzhan Kopzhanova (Копжанова Аружан), Student ID 24B031054, grou
 A one-page personal portfolio in Kazakh, Russian and English: introduction, education, completed subjects, activities, projects, plans, contact and privacy statement. No backend, no login, no database. See `docs/01_requirements.md`.
 
 ## How to run
-The website in `src/` is the production build (static HTML, CSS, JS) exactly as uploaded to `htdocs` on InfinityFree.
+The website in `src/` is the production build (static files) exactly as uploaded to `htdocs` on InfinityFree.
 - Local preview: open a terminal in `src/` and run `python -m http.server 8000`, then open http://localhost:8000
-- Rebuild from source (Lovable repo): `npm install`, then `npm run build`; upload the contents of `dist/` to `htdocs`.
+- Rebuild from source (repository https://github.com/kopzhanovaaruzhan/portfol-io): `bun install`, then `bun run build`; or run the GitHub Actions workflow "Build site" and download the artifact `site`. Upload its contents to `htdocs`.
 
 ## Repository map
 - `src/` website files as uploaded to htdocs
