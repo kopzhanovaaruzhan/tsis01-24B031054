@@ -13,5 +13,13 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "No photograph, avatar with initials only",
+    "Fonts loaded from Google Fonts",
+    "Host browser check redirects first visit to ?i=1; mobile Lighthouse performance 82",
+    "mailto link depends on the visitor's mail program",
+    "Three review findings not applied (REV-03, REV-07, REV-09)",
+    "Tested in Chrome and Edge only",
+    "No teacher checkpoints were held"
+  ]
 }
