@@ -60,7 +60,7 @@ Remaining limitation: standalone production build not independently verified—m
 Removal of 45 unused files in src/components/ui (button.tsx kept) and 37 unused direct dependencies. All retained packages stay at their versions.
 
 ## Problems found
-- The earlier read-only inspection (exchange 08) listed react-dom, tailwindcss, @tailwindcss/vite, @tanstack/router-plugin and vite-tsconfig-paths as unused; during the cleanup the tool kept them because the build and the CSS need them. That earlier list was wrong, and removing them would have broken the build.
+- An earlier read-only inspection of the project in Lovable (2026-12-06, 04:05; not saved as a separate exchange file) listed react-dom, tailwindcss, @tailwindcss/vite, @tanstack/router-plugin, vite-tsconfig-paths and tw-animate-css as unused; during the cleanup the tool kept them because the build and src/styles.css need them. That earlier list was wrong, and removing them would have broken the build.
 - The tool could not run the standalone production build in its own environment, so the production build is verified separately.
 
 ## Changes made
