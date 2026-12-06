@@ -41,15 +41,15 @@ Already compliant: Full FR-01/FR-02 live translation, document title, meta descr
 ````
 
 ## Output used
-Findings REV-01, REV-02 and REV-04 were accepted, and REV-08 was applied with different values (11 px and 12 px); they were implemented in exchange 10. REV-05 was rejected. The decisions with reasons are in docs/05_ai_review.md.
+Findings REV-01, REV-02 and REV-04 were accepted, and REV-08 was applied with different values (11 px and 12 px); they were implemented in exchange 08. REV-05 was rejected. The decisions with reasons are in docs/05_ai_review.md.
 
 ## Problems found
-- REV-06 (icons without aria-hidden) contradicts the same tool's answer in exchange 08, which said that all decorative icons have aria-hidden; it was not applied because the rendered DOM must show the real state first.
+- REV-06 (icons without aria-hidden) contradicts the same tool's earlier read-only inspection (not saved as a separate exchange file), which said that all decorative icons have aria-hidden; it was not applied because the rendered DOM must show the real state first.
 - REV-05 (absolute favicon path) does not apply because the site is served from the root of its domain.
 - REV-03, REV-07 and REV-09 were not applied in this round because of the deadline and the limited credits; they are listed as remaining improvements.
 
 ## Changes made
-REV-01, REV-02, REV-04 and REV-08 were implemented by Lovable in exchange 10 and committed to the GitHub repository (see the commit history of the portfol-io repository, 2026-12-06).
+REV-01, REV-02, REV-04 and REV-08 were implemented by Lovable in exchange 08 and committed to the GitHub repository (see the commit history of the portfol-io repository, 2026-12-06).
 
 ## Verification sources
 - Each finding was compared with the source files and the rendered page.
